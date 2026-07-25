@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "TJM2Net: employee vs freelance salary simulator",
+    "description": "Calculate your monthly net salary as an employee, or your net freelance income from your daily rate. Free simulator built for the French market."
+  },
+  "header": {
+    "name": "TJM2Net",
+    "tagline": "Turn your daily rate or your gross salary into real monthly take-home pay."
+  },
+  "tabs": {
+    "cdi": "Employee (CDI)",
+    "freelance": "Freelance"
+  },
+  "common": {
+    "perYear": "€ / year",
+    "perDay": "€ / day",
+    "resultNetMensuelAvantImpot": "Net monthly income before tax",
+    "resultNetMensuelApresImpot": "Net monthly income after tax (estimate)",
+    "detailTitle": "How this amount is calculated",
+    "impositionLabel": "Average personal income tax rate (optional)",
+    "impositionHelp": "Your average tax rate, shown on your French tax notice under « taux moyen d'imposition ». Leave at 0 to see net income before tax.",
+    "annual": "per year",
+    "monthly": "per month"
+  },
+  "cdi": {
+    "intro": "How much you actually take home every month from your annual gross salary.",
+    "brutLabel": "Annual gross salary",
+    "statutLabel": "Employee status",
+    "statutCadre": "Manager / senior status (cadre)",
+    "statutNonCadre": "Non-manager status (non-cadre)",
+    "detail": {
+      "brut": "Annual gross salary",
+      "cotisations": "− Employee social contributions ({taux} %, {statut} status)",
+      "netAnnuelAvantImpot": "= Annual net income before tax",
+      "impot": "− Estimated income tax ({taux} %)",
+      "netAnnuelApresImpot": "= Annual net income after tax",
+      "diviser12": "÷ 12 months = monthly net income"
+    }
+  },
+  "freelance": {
+    "intro": "How much stays in your pocket each month from your daily rate, depending on your legal status.",
+    "tjmLabel": "Daily rate, excl. tax (TJM HT)",
+    "joursLabel": "Billable days per year",
+    "joursHelp": "Number of days actually invoiced during the year, after holidays, public holidays, business development and gaps between contracts. 210 to 220 days is a realistic average for an independent consultant.",
+    "statutLabel": "Legal status",
+    "statutMicro": "Micro-entreprise (sole trader)",
+    "statutPortage": "Umbrella company (portage salarial)",
+    "statutSasu": "SASU (single-shareholder company)",
+    "statutEurl": "EURL (single-member company, self-employed manager)",
+    "fraisGestionLabel": "Umbrella company management fee",
+    "fraisGestionHelp": "Typically between 5% and 10% of invoiced revenue, depending on the umbrella company.",
+    "chargesFixesLabel": "Annual fixed costs (accountant, professional insurance...)",
+    "chargesFixesHelp": "Running costs of your company, deducted from revenue before the salary is computed.",
+    "plafondWarning": "This revenue ({ca} €) exceeds the micro-entreprise threshold ({plafond} €). Beyond this point you automatically switch to the standard tax regime and this estimate no longer applies.",
+    "caAnnuel": "Annual revenue, excl. tax",
+    "detailMicro": {
+      "ca": "Annual revenue, excl. tax ({tjm} € × {jours} days)",
+      "cotisations": "− Sole trader social contributions ({taux} % of revenue)",
+      "netAnnuelAvantImpot": "= Annual net income before tax",
+      "abattement": "Taxable base after {abattement} % flat allowance: {base} €",
+      "impot": "− Estimated income tax ({taux} % of taxable base)",
+      "netAnnuelApresImpot": "= Annual net income after tax",
+      "diviser12": "÷ 12 months = monthly net income"
+    },
+    "detailSalarie": {
+      "ca": "Annual revenue, excl. tax ({tjm} € × {jours} days)",
+      "fraisPortage": "− Management fee ({taux} %)",
+      "fraisSasu": "− Annual fixed costs",
+      "caApresFrais": "= Available revenue",
+      "brut": "÷ (1 + employer contributions {tauxPatronales} %) = annual gross salary",
+      "cotisations": "− Employee contributions ({taux} %)",
+      "netAnnuelAvantImpot": "= Annual net income before tax",
+      "impot": "− Estimated income tax ({taux} %)",
+      "netAnnuelApresImpot": "= Annual net income after tax",
+      "diviser12": "÷ 12 months = monthly net income"
+    },
+    "detailTNS": {
+      "ca": "Annual revenue, excl. tax ({tjm} € × {jours} days)",
+      "chargesFixes": "− Annual fixed costs",
+      "caDisponible": "= Available revenue",
+      "netAvantImpotTNS": "÷ (1 + self-employed social contributions {taux} %) = net income before tax",
+      "cotisations": "of which social contributions paid: {montant} €",
+      "abattement": "Taxable base after {abattement} % flat allowance (business expenses): {base} €",
+      "impot": "− Estimated income tax ({taux} % of taxable base)",
+      "netAnnuelApresImpot": "= Annual net income after tax",
+      "diviser12": "÷ 12 months = monthly net income"
+    }
+  },
+  "disclaimer": {
+    "title": "This is an estimate",
+    "text": "This simulator uses average rates commonly observed in France to give a quick ballpark figure. Your actual situation (collective agreement, tax bracket, ACRE exemption, real business expenses...) can change these amounts. For an exact figure, consult an accountant or your payroll department."
+  },
+  "footer": {
+    "copyright": "© {year} Riadh MNASRI",
+    "readme": "How the calculation works",
+    "sourceCode": "Source code"
+  }
+}

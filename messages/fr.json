@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "TJM2Net : simulateur CDI vs freelance",
+    "description": "Calculez votre salaire net mensuel en CDI ou votre revenu net en freelance à partir de votre TJM. Simulateur gratuit adapté au marché français."
+  },
+  "header": {
+    "name": "TJM2Net",
+    "tagline": "Votre TJM ou votre brut, transformés en net mensuel réel."
+  },
+  "tabs": {
+    "cdi": "Salarié (CDI)",
+    "freelance": "Freelance"
+  },
+  "common": {
+    "perYear": "€ / an",
+    "perDay": "€ / jour",
+    "resultNetMensuelAvantImpot": "Net mensuel avant impôt",
+    "resultNetMensuelApresImpot": "Net mensuel après impôt (estimation)",
+    "detailTitle": "Comment ce montant est calculé",
+    "impositionLabel": "Taux d'imposition moyen sur le revenu (optionnel)",
+    "impositionHelp": "Votre taux moyen d'imposition personnel (visible sur votre avis d'imposition, rubrique « taux moyen d'imposition »). Laissez à 0 pour voir le net avant impôt.",
+    "annual": "par an",
+    "monthly": "par mois"
+  },
+  "cdi": {
+    "intro": "Combien vous touchez réellement chaque mois à partir de votre salaire brut annuel.",
+    "brutLabel": "Salaire brut annuel",
+    "statutLabel": "Statut",
+    "statutCadre": "Cadre",
+    "statutNonCadre": "Non-cadre",
+    "detail": {
+      "brut": "Salaire brut annuel",
+      "cotisations": "− Cotisations salariales ({taux} %, statut {statut})",
+      "netAnnuelAvantImpot": "= Net annuel avant impôt",
+      "impot": "− Impôt sur le revenu estimé ({taux} %)",
+      "netAnnuelApresImpot": "= Net annuel après impôt",
+      "diviser12": "÷ 12 mois = net mensuel"
+    }
+  },
+  "freelance": {
+    "intro": "Combien vous reste-t-il en net chaque mois à partir de votre TJM HT, selon votre statut juridique.",
+    "tjmLabel": "TJM HT (Taux Journalier Moyen)",
+    "joursLabel": "Jours facturés par an",
+    "joursHelp": "Nombre de jours réellement facturés dans l'année, une fois retirés congés, jours fériés, prospection et inter-contrats. 210 à 220 jours est une moyenne réaliste pour un consultant indépendant.",
+    "statutLabel": "Statut juridique",
+    "statutMicro": "Micro-entreprise",
+    "statutPortage": "Portage salarial",
+    "statutSasu": "SASU (président assimilé salarié)",
+    "statutEurl": "EURL (gérant associé unique, TNS)",
+    "fraisGestionLabel": "Frais de gestion de la société de portage",
+    "fraisGestionHelp": "Généralement entre 5 % et 10 % du chiffre d'affaires facturé, selon la société de portage.",
+    "chargesFixesLabel": "Charges fixes annuelles (comptable, assurance RC pro...)",
+    "chargesFixesHelp": "Frais de fonctionnement de votre société, prélevés sur le chiffre d'affaires avant le calcul du salaire.",
+    "plafondWarning": "Ce chiffre d'affaires ({ca} €) dépasse le plafond micro-entreprise ({plafond} €). Au-delà, vous basculez automatiquement au régime réel : cette estimation n'est plus valable.",
+    "caAnnuel": "Chiffre d'affaires annuel HT",
+    "detailMicro": {
+      "ca": "Chiffre d'affaires annuel HT ({tjm} € × {jours} jours)",
+      "cotisations": "− Cotisations sociales micro-entrepreneur ({taux} % du CA)",
+      "netAnnuelAvantImpot": "= Net annuel avant impôt",
+      "abattement": "Base imposable après abattement forfaitaire de {abattement} % : {base} €",
+      "impot": "− Impôt sur le revenu estimé ({taux} % de la base imposable)",
+      "netAnnuelApresImpot": "= Net annuel après impôt",
+      "diviser12": "÷ 12 mois = net mensuel"
+    },
+    "detailSalarie": {
+      "ca": "Chiffre d'affaires annuel HT ({tjm} € × {jours} jours)",
+      "fraisPortage": "− Frais de gestion ({taux} %)",
+      "fraisSasu": "− Charges fixes annuelles",
+      "caApresFrais": "= Chiffre d'affaires disponible",
+      "brut": "÷ (1 + charges patronales {tauxPatronales} %) = salaire brut annuel",
+      "cotisations": "− Cotisations salariales ({taux} %)",
+      "netAnnuelAvantImpot": "= Net annuel avant impôt",
+      "impot": "− Impôt sur le revenu estimé ({taux} %)",
+      "netAnnuelApresImpot": "= Net annuel après impôt",
+      "diviser12": "÷ 12 mois = net mensuel"
+    },
+    "detailTNS": {
+      "ca": "Chiffre d'affaires annuel HT ({tjm} € × {jours} jours)",
+      "chargesFixes": "− Charges fixes annuelles",
+      "caDisponible": "= Chiffre d'affaires disponible",
+      "netAvantImpotTNS": "÷ (1 + cotisations sociales TNS {taux} %) = rémunération nette avant impôt",
+      "cotisations": "dont cotisations sociales TNS versées : {montant} €",
+      "abattement": "Base imposable après abattement forfaitaire de {abattement} % (frais professionnels) : {base} €",
+      "impot": "− Impôt sur le revenu estimé ({taux} % de la base imposable)",
+      "netAnnuelApresImpot": "= Net annuel après impôt",
+      "diviser12": "÷ 12 mois = net mensuel"
+    }
+  },
+  "disclaimer": {
+    "title": "Ceci est une estimation",
+    "text": "Ce simulateur utilise des taux moyens couramment observés en France pour donner un ordre de grandeur rapide. Votre situation réelle (convention collective, tranches d'imposition, ACRE, exonérations, frais professionnels réels...) peut faire varier ces montants. Pour un calcul exact, consultez un expert-comptable ou votre service de paie."
+  },
+  "footer": {
+    "copyright": "© {year} Riadh MNASRI",
+    "readme": "Comment fonctionne le calcul",
+    "sourceCode": "Code source"
+  }
+}

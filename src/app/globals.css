@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f5f0;
+  --foreground: #1c2321;
+  --surface: #ffffff;
+  --border: #e4dfd3;
+  --primary: #0f6e5c;
+  --primary-foreground: #ffffff;
+  --accent: #c2661a;
+  --accent-foreground: #ffffff;
+  --muted: #6b6558;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #14171a;
+    --foreground: #eef0ee;
+    --surface: #1c2023;
+    --border: #2c3134;
+    --primary: #2bb693;
+    --primary-foreground: #0a1210;
+    --accent: #e08a3e;
+    --accent-foreground: #1c1005;
+    --muted: #9aa0a0;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
 }
