@@ -91,7 +91,7 @@
     "text": "This simulator uses average rates commonly observed in France to give a quick ballpark figure. Your actual situation (collective agreement, tax bracket, ACRE exemption, real business expenses...) can change these amounts. For an exact figure, consult an accountant or your payroll department."
   },
   "footer": {
-    "copyright": "© {year} Riadh MNASRI",
+    "copyright": "© {year} <a>Riadh MNASRI</a>",
     "readme": "How the calculation works",
     "sourceCode": "Source code"
   }

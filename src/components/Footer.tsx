@@ -7,7 +7,16 @@ export function Footer() {
   return (
     <footer className="border-t border-border">
       <div className="mx-auto flex max-w-3xl flex-col items-center gap-2 px-6 py-6 text-sm text-muted sm:flex-row sm:justify-between">
-        <span>{t("copyright", { year })}</span>
+        <span>
+          {t.rich("copyright", {
+            year,
+            a: (chunks) => (
+              <a href="https://riadh-mnasri.pro" className="hover:underline">
+                {chunks}
+              </a>
+            ),
+          })}
+        </span>
         <a
           href="https://github.com/riadh-mnasri/tjm2net"
           target="_blank"

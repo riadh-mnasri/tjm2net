@@ -91,7 +91,7 @@
     "text": "Ce simulateur utilise des taux moyens couramment observés en France pour donner un ordre de grandeur rapide. Votre situation réelle (convention collective, tranches d'imposition, ACRE, exonérations, frais professionnels réels...) peut faire varier ces montants. Pour un calcul exact, consultez un expert-comptable ou votre service de paie."
   },
   "footer": {
-    "copyright": "© {year} Riadh MNASRI",
+    "copyright": "© {year} <a>Riadh MNASRI</a>",
     "readme": "Comment fonctionne le calcul",
     "sourceCode": "Code source"
   }
